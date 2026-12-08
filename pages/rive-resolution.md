@@ -7,7 +7,7 @@ const { t } = useI18n()
     '-translate-y-50': $clicks >= 1
 }"><Typewriter immediate>{{ t('rive.res.h1') }}</Typewriter></h1>
 
-<BlueskyProfile v-if="$clicks >= 1" class="absolute right-10 bottom-10 anim-in-top" style="animation-delay: 2s" theme="light" />
+<BlueskyProfile v-if="$clicks >= 1" class="absolute right-10 bottom-10 anim-in-top" style="animation-delay: 2s" theme="light" handle="fettstorch.dev" />
 
 <div v-if="$clicks >= 1" class="absolute left-50 bottom-10 w-full anim-in-left">
     <div><Typewriter immediate>{{ t('rive.res.linkLabel') }}</Typewriter></div>
