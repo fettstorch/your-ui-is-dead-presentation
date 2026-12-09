@@ -23,6 +23,7 @@ const { t } = useI18n()
 v-if="$clicks >= 2"
  class="absolute right-10 anim-in bottom-10"
  style="border: 1px solid var(--slidev-theme-primary); box-shadow: 0 0 2rem var(--slidev-theme-primary)">
+
 ````md magic-move { at: 3 }
 ```js
 document.getElementById('my-el')

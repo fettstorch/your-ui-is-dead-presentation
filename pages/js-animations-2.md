@@ -28,6 +28,7 @@ v-if="$clicks >= 1"
     'translate-y-5': $clicks >= 4
  }"
  style="border: 1px solid var(--slidev-theme-primary); box-shadow: 0 0 2rem var(--slidev-theme-primary)">
+
 ````md magic-move { at: 2 }
 ```js
   import { animate } from "motion";

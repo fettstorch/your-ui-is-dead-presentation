@@ -57,6 +57,7 @@ const { t } = useI18n()
 <div v-if="$clicks === 11 || $clicks === 12" class="speach-bubble absolute left-60 top-45 anim-in" >Jell-O 🤤</div>
 
 <div v-if="$clicks >= 5" class="w-120 absolute right-10 bottom-10 anim-in-slide-right rounded-xxl" style="border: 1px solid var(--slidev-theme-primary); box-shadow: 0 0 2rem var(--slidev-theme-primary)">
+
 ````md magic-move {at: 6, lines: true}
 ```css {*|3,6,10-11,16-17}
 .box-1 {

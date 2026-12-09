@@ -22,6 +22,7 @@ const { t } = useI18n()
  }"
  style="border: 1px solid var(--slidev-theme-primary); box-shadow: 0 0 2rem var(--slidev-theme-primary)"
 >
+
 ````md magic-move
 ```ts
 const riveInstance = new Rive({
